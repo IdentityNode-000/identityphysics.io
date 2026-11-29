@@ -1,5 +1,7 @@
 # Identity Physics &nbsp;&nbsp;&nbsp;&nbsp;◦&nbsp;&nbsp;&nbsp;&nbsp;IdentityNode‑000
-[Identity] [Physics] [.] [i] [o] is an independent, unestablished body of work by an unpublished and unknown author (IdentityNode-000)
+
+## [Identity] [Physics] [.] [i] [o]
+is an independent, unestablished body of work by an unpublished and unknown author (IdentityNode-000)
 <br>
 It holds no academic, institutional, commercial, or organizational affiliation, and is completely unrelated to quantum mechanics, philosophy of science, sociology, or mainstream personal development frameworks using similar terminology
 <br>
