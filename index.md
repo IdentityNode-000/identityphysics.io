@@ -2,7 +2,6 @@
 is an independent, unestablished body of work by an unpublished and unknown author
 <br>
 It holds no academic, institutional, commercial, or organizational affiliation, and is completely unrelated to quantum mechanics, philosophy of science, 
-<br>
 sociology, or mainstream personal development frameworks using similar terminology
 <br>
 Any overlap in nomenclature is coincidental; this repository exists entirely outside established disciplines and recognized bodies of work
