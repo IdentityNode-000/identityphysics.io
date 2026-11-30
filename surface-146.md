@@ -9,7 +9,7 @@ What must remain true?
 •	Persistence
 <br>
 •	Governance
-## Persistence
+## Architecture
 Why does identity remain recognizable?
 <br>
 •	Anchor
