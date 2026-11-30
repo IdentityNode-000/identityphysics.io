@@ -1,39 +1,48 @@
 # Identity as Structured State
-________________________________________
 ## Invariants
 What must remain true?
+<br>
 •	Stability
+<br>
 •	Continuity
+<br>
 •	Persistence
+<br>
 •	Governance
-________________________________________
 ## Persistence
 Why does identity remain recognizable?
+<br>
 •	Anchor
+<br>
 •	Lineage
+<br>
 •	Compass
-________________________________________
 ## Transformation
 How does identity change?
+<br>
 •	Torsion
+<br>
 •	Drift
+<br>
 •	Collapse
+<br>
 •	Reform
-________________________________________
 ## Execution
 How does identity operate?
+<br>
 •	Runtime
+<br>
 •	Determinism
+<br>
 •	Purity
-________________________________________
 ## Primitives
 What exists within the field?
-•	Identity State
-•	Node
-•	Emergence
-•	Prevalence
-________________________________________
-
 <br>
+•	Identity State
+<br>
+•	Node
+<br>
+•	Emergence
+<br>
+•	Prevalence
 # [Threshold](/index.md) ⌂
-
