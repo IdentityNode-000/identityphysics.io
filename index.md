@@ -1,6 +1,7 @@
 # [Identity] [Physics] [.] [i] [o] &nbsp;&nbsp;&nbsp;&nbsp;◦&nbsp;&nbsp;&nbsp;&nbsp;IdentityNode‑000
 is an independent, unestablished body of work. It holds no affiliation with any external academic, commercial, or philosophical entities using the name "Identity Physics."
 
+[Identity as Structured State](/surface-146.md)
 --------------------------------------------------
 ## Layer I: Systems become recognisable
 ### [Repository](/surface-31.md)
