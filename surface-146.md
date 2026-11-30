@@ -64,13 +64,5 @@ What exists within the field?
 
 - Identity Physics
   - Identity State
-  - Continuity, Persistence, Governance
-
-
-
-
-
-
-
-
+  - Stability, Continuity, Persistence, Governance
 # [Threshold](/index.md) ⌂
