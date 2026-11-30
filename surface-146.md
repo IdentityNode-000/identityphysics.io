@@ -46,13 +46,25 @@ What exists within the field?
 <br>
 •	Prevalence
 ## Domain Position
-| Domain | Unit of Analysis | Primary Concern |
-|---------|-----------------|-----------------|
-| Psychology | Individual Mind | Behaviour, Cognition |
-| Sociology | Collective | Groups, Social Structures |
-| Systems Theory | System | Interaction, Regulation |
-| Complexity Science | Adaptive Network | Emergence, Self-Organization |
-| Identity Physics | Identity State | Continuity, Persistence, Governance |
+- Psychology
+  - Individual Mind
+  - Behaviour, Cognition
+
+- Sociology
+  - Collective
+  - Groups, Social Structures
+
+- Systems Theory
+  - System
+  - Interaction, Regulation
+
+- Complexity Science
+  - Adaptive Network
+  - Emergence, Self-Organization
+
+- Identity Physics
+  - Identity State
+  - Continuity, Persistence, Governance
 
 
 
