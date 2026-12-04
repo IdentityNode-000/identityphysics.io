@@ -14,5 +14,5 @@ After the fourth image:
 <br>
 6) Render a fifth image that continues the visual logic — something that feels like the next step in the
 sequence.
-<br>
+
 # [Threshold](/index.md) ⌂
