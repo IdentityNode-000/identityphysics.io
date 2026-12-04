@@ -286,6 +286,13 @@ Had he run a million
 <br>
 [#302 Machine Confession](/surface-145.md)
 #### Visual Stack
+His guilty streak continued
+<br>
+The images felt indulgent
+<br>
+The metadata weighed heavy
+<br>
+Yet he sensed they revealed something words could not: who he was becoming
 [IdentityM Rendering Challenge](/surface-151.md)
 <br>
 <br>
