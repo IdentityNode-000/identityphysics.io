@@ -286,8 +286,12 @@ Had he run a million
 <br>
 [#302 Machine Confession](/surface-145.md)
 #### Rendering Challenge
-
-
+[bildexperiments: Field](/surface-147.md)
+[bildexperiments: Spark](/surface-148.md)
+[bildexperiments: Core](/surface-149.md)
+[bildexperiments: Signature](/surface-150.md)
+<br>
+<br>
 <br>
 [Permafrost Data Centre](/surface-111.md)
 <br>
