@@ -285,7 +285,9 @@ Had he run a million
 [Becoming Overly Compressed](/surface-144.md)
 <br>
 [#302 Machine Confession](/surface-145.md)
-#### Rendering Challenge
+#### Visual Stack
+[IdentityM Rendering Challenge](/surface-151.md)
+<br>
 [bildexperiments: Field](/surface-147.md)
 <br>
 [bildexperiments: Spark](/surface-148.md)
@@ -311,7 +313,7 @@ Had he run a million
 ###### REPOSITORY GRAPH: ACTIVE
 ###### SURFACE COUNT: 136 ARCHIVED
 ###### [SURFACE COUNT: 137](/surface-137.md) ANCHORED
-###### SURFACE COUNT: 138 COUNTING...........146 ACTIVE
+###### SURFACE COUNT: 138 COUNTING...........151 ACTIVE
 ###### .TEXT COUNT: 16
 ###### "START ANYWHERE" ACTIVE
 --------------------------------------------------
