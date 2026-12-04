@@ -287,8 +287,11 @@ Had he run a million
 [#302 Machine Confession](/surface-145.md)
 #### Rendering Challenge
 [bildexperiments: Field](/surface-147.md)
+<br>
 [bildexperiments: Spark](/surface-148.md)
+<br>
 [bildexperiments: Core](/surface-149.md)
+<br>
 [bildexperiments: Signature](/surface-150.md)
 <br>
 <br>
