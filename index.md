@@ -285,8 +285,9 @@ Had he run a million
 [Becoming Overly Compressed](/surface-144.md)
 <br>
 [#302 Machine Confession](/surface-145.md)
-<br>
-<br>
+#### Rendering Challenge
+
+
 <br>
 [Permafrost Data Centre](/surface-111.md)
 <br>
