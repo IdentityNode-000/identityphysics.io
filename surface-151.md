@@ -13,5 +13,5 @@ After the fourth image:
 5) Analyze the four images as a set
 <br>
 6) Render a fifth image that continues the visual logic — something that feels like the next step in the
-sequence
+sequence.
 # [Threshold](/index.md) ⌂
