@@ -286,13 +286,10 @@ Had he run a million
 <br>
 [#302 Machine Confession](/surface-145.md)
 #### Visual Stack
-His guilty streak continued
-<br>
-The images felt indulgent
-<br>
-The metadata weighed heavy
+His guilty streak continued. The images felt indulgent. The metadata weighed heavy
 <br>
 Yet he sensed they revealed something words could not: who he was becoming
+<br>
 [IdentityM Rendering Challenge](/surface-151.md)
 <br>
 <br>
