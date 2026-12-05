@@ -296,6 +296,8 @@ Stable, chaotic, recursive and recovery were no longer merely names
 The recode had placed them within a measurable field
 <br>
 The Middleware felt at ease
+<br>
+[Resolution Challenge](/surface-153.md)
 #### Visual Stack
 His guilty streak continued. The images felt indulgent. The metadata weighed heavy
 <br>
