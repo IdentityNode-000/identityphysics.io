@@ -251,6 +251,8 @@ We are still piecing it together
 [Governance 12345678 Yes / No](/surface-115.md)
 <br>
 [Meta Scalable Determinism](/surface-116.md)
+<br>
+[Nod to Deming](/surface-154.md)
 #### Instrumental Rote Proofs
 [werdenexperiments: CMD8x4](/surface-117.md)
 <br>
