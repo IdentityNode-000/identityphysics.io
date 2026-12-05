@@ -36,9 +36,7 @@ The underlying pattern is the same
 Measurement remains
 <br>
 Context moves
-<br>
-The result is that many apparent statistical problems are not statistical problems at all
-<br>
+#### The result is that many apparent statistical problems are not statistical problems at all
 They are problems of continuity, comparability, and drift
 <br>
 Deming taught us to understand systems
@@ -53,7 +51,7 @@ The answer begins by recognising that variation is only part of the story
 #### Comparisons mislead
 #### Identities evolve
 And measurement, no matter how precise, cannot escape the need to understand what is being measured in the first place
-## This is not a revision of Deming
-## It is a nod to him
+#### This is not a revision of Deming
+#### It is a nod to him
 A continuation of systems thinking into environments where change is no longer the exception, but the operating condition
 # [Threshold](/index.md) ⌂
