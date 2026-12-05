@@ -1,4 +1,4 @@
-A Nod to Deming
+# A Nod to Deming
 W. Edwards Deming taught generations how to think about systems, variation, feedback, management, and improvement.
 The principles endure.
 The world changed.
@@ -32,3 +32,4 @@ And measurement, no matter how precise, cannot escape the need to understand wha
 This is not a revision of Deming.
 It is a nod to him.
 A continuation of systems thinking into environments where change is no longer the exception, but the operating condition.
+# [Threshold](/index.md) ⌂
