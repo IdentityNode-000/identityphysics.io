@@ -303,6 +303,7 @@ Yet he sensed they revealed something words could not: who he was becoming
 <br>
 <br>
 [werdenexperiments: CMD15x5 Recode](/surface-152.md)
+<br>
 As the environments loaded, the vectors intertwined and the hidden distances between identities began to emerge
 <br>
 Stable, chaotic, recursive and recovery were no longer merely names
