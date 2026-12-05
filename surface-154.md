@@ -1,4 +1,4 @@
-# A Nod to Deming
+# Nod to Deming
 W. Edwards Deming taught generations how to think about systems, variation, feedback, management, and improvement
 <br>
 The principles endure
