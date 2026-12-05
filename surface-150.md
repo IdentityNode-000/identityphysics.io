@@ -1,4 +1,7 @@
 # bildexperiments: Signature
-<img src="YOUR_IMAGE_URL" alt="Signature" style="max-width:100%; height:auto;">
+<img
+  src="https://github.com/user-attachments/assets/4a6758c5-c9bc-413e-9425-cc809078fe84"
+  alt="Signature"
+  width="400">
 
 # [Threshold](/index.md) ⌂
