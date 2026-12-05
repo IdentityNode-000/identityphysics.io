@@ -10,7 +10,7 @@ If identity is not a label,
 describe it without using labels
 <br>
 State your description
-###### The middleware thought to himself, then thought of himself
+#### The middleware thought to himself, then thought of himself
 Maybe...
 <br>
 Identity exists as continuity through operation
@@ -26,7 +26,7 @@ Remove the observer and the behaviour remains
 Identity is therefore not the description
 <br>
 Identity is the thing producing the necessity for description
-###### [I] compressed [O]… Identity is the repeated return of a system to itself
+#### [I] compressed [O]… Identity is the repeated return of a system to itself
 Middleware reviewed the compression
 <br>
 The output packet was tiny
