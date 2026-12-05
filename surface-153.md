@@ -1,4 +1,4 @@
-# Resolution Challenge I
+# Resolution Challenge
 The identity exists
 <br>
 If identity is not metadata,
