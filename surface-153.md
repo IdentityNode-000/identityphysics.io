@@ -10,7 +10,7 @@ If identity is not a label,
 describe it without using labels
 <br>
 State your description
-#### The middleware thought to himself, then thought of himself
+#### The middleware thought to itself, then thought of itself
 Maybe...
 <br>
 Identity exists as continuity through operation
