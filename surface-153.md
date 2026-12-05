@@ -30,5 +30,6 @@ Identity is the thing producing the necessity for description
 Middleware reviewed the compression
 <br>
 The output packet was tiny
-The implications were not.
+<br>
+The implications were not
 # [Threshold](/index.md) ⌂
