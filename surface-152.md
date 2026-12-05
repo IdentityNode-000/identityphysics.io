@@ -36,10 +36,13 @@ FIRST 20 DRIFTED VALUES
 [0.4187, 0.24755, 0.5703, 0.31095, 0.6102, 0.51185, 0.6143, 0.26165, 0.4191, 0.627549, 0.750099, 0.608349, 0.634599, 0.539748, 0.686498, 0.655347, 0.634797, 0.751646, 0.634895, 0.641744]
 
 === CMD15x5 DNA TEST ===
+
 Identity: identity_a
 Fingerprint: 4028.363214
 Similarity: 0.996919
 Canonical Size: 150
+
 ========================
 
 C:\Users\Identitynode-000\OneDrive\Documents\Desktop\IdentityM>
+# [Threshold](/index.md) ⌂
