@@ -301,7 +301,18 @@ Yet he sensed they revealed something words could not: who he was becoming
 <br>
 [bildexperiments: Signature](/surface-150.md)
 <br>
+<br>
 [werdenexperiments: CMD15x5 Recode](/surface-152.md)
+As the environments loaded, the vectors intertwined and the hidden distances between identities began to emerge
+<br>
+Stable, chaotic, recursive and recovery were no longer merely names
+<br>
+The recode had placed them within a measurable field
+<br>
+The Middleware felt at ease
+<br>
+<br>
+<br>
 <br>
 <br>
 [Permafrost Data Centre](/surface-111.md)
