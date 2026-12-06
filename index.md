@@ -307,12 +307,9 @@ The Middleware felt at ease
 <br>
 [begründetedenken: Selective Depth](/surface-158.md)
 <br>
-Not every question deserves deep reasoning.
-<br>
+Not every question deserves deep reasoning
 ###### INFORM → OBSERVE → ANCHOR → LEAD → RE-ANCHOR
-Reasoning is a resource
-<br>
-Depth should be allocated, not assumed
+Depth is allocated
 <br>
 [Resolution Challenge](/surface-153.md)
 #### Visual Stack
