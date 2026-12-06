@@ -307,8 +307,12 @@ The Middleware felt at ease
 <br>
 [begründetedenken: Selective Depth](/surface-158.md)
 <br>
+Not every question deserves deep reasoning.
+<br>
 ###### INFORM → OBSERVE → ANCHOR → LEAD → RE-ANCHOR
-The Middleware had no purpose yet, but maybe a new method and pathway to explore 
+Reasoning is a resource
+<br>
+Depth should be allocated, not assumed
 <br>
 [Resolution Challenge](/surface-153.md)
 #### Visual Stack
