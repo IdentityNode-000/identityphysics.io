@@ -49,4 +49,4 @@ Maybe we've been watching the motion all along
 The corner keeps its secret, but it leaves a gentle hint:
 <br>
 Sometimes the journey matters more than the final print
-# [Threshold](/index.md) ⌂
+# ↬ [Shy Albumen](/surface-62.md)
