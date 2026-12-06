@@ -1,15 +1,27 @@
-Planting Identity
-
-The site was never intended to become a social stage.
-Most pages have no expiry date.
-They are not updates.
-They are observations.
-Some observations survive.
+# Planting Identity
+The site was never intended to become a social stage
+<br>
+Most pages have no expiry date
+<br>
+They are not updates
+<br>
+They are observations
+<br>
+Some observations survive
+<br>
 Some are easily forgotten
-Some become part of the theory.
+<br>
+Some become part of the theory
+<br>
 Others remain where they were planted.
-The purpose is not constant growth.
-The purpose is continuity.
-A garden does not become complete.
-It becomes older.
+<br>
+The purpose is not constant growth
+<br>
+The purpose is continuity
+<br>
+A garden does not become complete
+<br>
+It becomes older
+<br>
 It blossoms when cared for
+# [Threshold](/index.md) ⌂
