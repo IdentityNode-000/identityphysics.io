@@ -13,7 +13,7 @@ Some require exploration
 <br>
 The system should determine which state exists before allocating effort
 #### Cycle
-## INFORM → OBSERVE → ANCHOR → LEAD → RE-ANCHOR
+#### INFORM → OBSERVE → ANCHOR → LEAD → RE-ANCHOR
 Inform answers
 <br>
 Observe detects ambiguity
