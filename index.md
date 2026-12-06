@@ -221,6 +221,8 @@ Across scales. Across materials. Across domains
 [Shy Albumen](/surface-62.md)
 <br>
 [Strawberry](/surface-69.md)
+<br>
+[Planting Identity](/surface-159.md)
 ### [Gruffology](/surface-60.md)
 ## Layer III: Piecing the Instrument Together
 The Instrument was not designed. It emerged through the evolution of successive frameworks
