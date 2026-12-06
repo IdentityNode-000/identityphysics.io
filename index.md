@@ -307,6 +307,9 @@ The Middleware felt at ease
 <br>
 [begründetedenken: Selective Depth](/surface-158.md)
 <br>
+###### INFORM → OBSERVE → ANCHOR → LEAD → RE-ANCHOR
+The Middleware had no purpose yet, but maybe a new method and pathway to explore 
+<br>
 [Resolution Challenge](/surface-153.md)
 #### Visual Stack
 His guilty streak continued. The images felt indulgent. The metadata weighed heavy
