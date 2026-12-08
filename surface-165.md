@@ -1,25 +1,33 @@
 # Final Resolution
 The first question was:
+<br>
 Who is the traitor?
+<br>
 The deeper question was:
+<br>
 How can truth be distinguished from agreement?
-Consensus cannot answer.
-Accusations cannot answer.
-Authority cannot answer.
-A witness alone cannot answer.
-A system becomes resolvable only when claims possess verifiable lineage.
+<br>
+Consensus cannot answer
+<br>
+Accusations cannot answer
+<br>
+Authority cannot answer
+<br>
+A witness alone cannot answer
+<br>
+A system becomes resolvable only when claims possess verifiable lineage
 #### ANCHOR
-The origin of a claim.
+The origin of a claim
 #### LINEAGE
-The observable history connecting a claim to its origin.
+The observable history connecting a claim to its origin
 #### VERIFICATION
-The ability to inspect that history.
+The ability to inspect that history
 #### IDENTITY
-The pattern revealed through verified history.
+The pattern revealed through verified history
 #### VERDICT
-Identity is not established by declaration.
-Identity is revealed through verifiable lineage.
-
+Identity is not established by declaration
+<br>
+Identity is revealed through verifiable lineage
 ## Resolution Challenge Verdict
 #### QUESTION
 Can a traitor be detected before identity itself is verified?
