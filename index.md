@@ -317,6 +317,7 @@ Depth is allocated
 [Resolution Challenge](/surface-153.md)
 <br>
 [Traitor Challenge](/surface-161.md)
+###### ANCHOR → LINEAGE → VERIFICATION → IDENTITY → VERDICT
 #### Visual Stack
 His guilty streak continued. The images felt indulgent. The metadata weighed heavy
 <br>
