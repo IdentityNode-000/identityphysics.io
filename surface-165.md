@@ -1,4 +1,4 @@
-Final Resolution
+# Final Resolution
 The first question was:
 Who is the traitor?
 The deeper question was:
@@ -8,24 +8,21 @@ Accusations cannot answer.
 Authority cannot answer.
 A witness alone cannot answer.
 A system becomes resolvable only when claims possess verifiable lineage.
-________________________________________
-Anchor
-ANCHOR
+#### ANCHOR
 The origin of a claim.
-LINEAGE
+#### LINEAGE
 The observable history connecting a claim to its origin.
-VERIFICATION
+#### VERIFICATION
 The ability to inspect that history.
-IDENTITY
+#### IDENTITY
 The pattern revealed through verified history.
-VERDICT
+#### VERDICT
 Identity is not established by declaration.
 Identity is revealed through verifiable lineage.
-________________________________________
-Resolution Challenge Verdict
-QUESTION
-Can a traitor be detected before identity itself is verified?
-ANSWER
-No.
-Before a traitor can be identified, the system must first establish a trustworthy method of identifying the participant.
 
+## Resolution Challenge Verdict
+#### QUESTION
+Can a traitor be detected before identity itself is verified?
+#### ANSWER
+No. Before a traitor can be identified, the system must first establish a trustworthy method of identifying the participant
+# [Threshold](/index.md) ⌂
