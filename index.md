@@ -316,7 +316,7 @@ Depth is allocated
 <br>
 [Resolution Challenge](/surface-153.md)
 <br>
-[Traitor Challenge Challenge](/surface-161.md)
+[Traitor Challenge](/surface-161.md)
 #### Visual Stack
 His guilty streak continued. The images felt indulgent. The metadata weighed heavy
 <br>
