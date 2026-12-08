@@ -71,7 +71,7 @@ Characteristics include:
 The defining feature is not the creation of defects
 <br>
 The defining feature is sudden visibility
-## La Patcha response and recovery
+#### La Patcha response and recovery
 Eventually the scanning slows
 <br>
 The findings remain
