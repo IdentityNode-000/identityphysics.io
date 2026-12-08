@@ -40,7 +40,7 @@ Abstraction, representation, simplification, and preservation of meaning
 What threatens coherence?
 <br>
 Contradictions, tensions, and competing pressures within a system
-#### Relationship to the Identity Persistence Framework
+## Relationship to the Identity Persistence Framework
 The Identity Persistence Framework evaluates whether identity survives
 <br>
 The Seven Domains provide a structured way to investigate why
