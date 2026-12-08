@@ -16,31 +16,31 @@ or language model, investigations repeatedly clustered around seven recurring do
 These domains do not replace Anchor, Lineage, or Compass
 <br>
 They are observational surfaces through which persistence becomes visible
-###### Boundary
+#### Boundary
 What defines the system?
 <br>
 Scope, separation, constraints, and limits
-###### Identity
+#### Identity
 What makes the system remain itself?
 <br>
 Continuity of character, function, purpose, and recognition through time
-###### Mode-Shift
+#### Mode-Shift
 How does the system change state?
 <br>
 Adaptation between operational states, roles, or conditions
-###### Horizon
+#### Horizon
 How far does continuity extend?
 <br>
 Persistence across memory, planning, scale, and time
-###### Transition
+#### Transition
 How does the system move from one state to another?
 <br>
 The pathways through which continuity survives change
-###### Compression
+#### Compression
 What can be removed without losing essence?
 <br>
 Abstraction, representation, simplification, and preservation of meaning
-###### Paradox
+#### Paradox
 What threatens coherence?
 <br>
 Contradictions, tensions, and competing pressures within a system
