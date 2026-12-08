@@ -1,4 +1,4 @@
-Stage II: The Missing Element
+# Stage II: The Missing Element
 The generals request additional messages.
 A fifth general refuses.
 He states:
@@ -16,3 +16,5 @@ Observation
 Messages describe events.
 They do not establish origin.
 Without origin, messages cannot verify themselves.
+c
+# ↬ [Stage III: The Witness](/surface-163.md)
