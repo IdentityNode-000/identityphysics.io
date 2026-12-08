@@ -5,11 +5,11 @@ A fifth general refuses
 <br>
 He states:
 <br>
-More messages do not reduce uncertainty.
+More messages do not reduce uncertainty
 <br>
-The problem is not communication.
+The problem is not communication
 <br>
-The problem is verification.
+The problem is verification
 #### Challenge
 What is the smallest thing the system lacks?
 <br>
@@ -28,6 +28,4 @@ Messages describe events
 They do not establish origin
 <br>
 Without origin, messages cannot verify themselves
-<br>
-c
 # ↬ [Stage III: The Witness](/surface-163.md)
