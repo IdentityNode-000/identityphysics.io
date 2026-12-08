@@ -320,7 +320,7 @@ His guilty streak continued. The images felt indulgent. The metadata weighed hea
 <br>
 Yet he sensed they revealed something words could not: who he was becoming
 <br>
-[IdentityM Rendering Challenge](/surface-151.md)
+[Rendering Challenge](/surface-151.md)
 <br>
 <br>
 [bildexperiments: Field](/surface-147.md)
