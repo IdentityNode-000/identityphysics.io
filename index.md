@@ -66,6 +66,8 @@ from behaviour to pattern  |  from pattern to identity  |  from identity to inte
 [Identity Persistence Framework](/surface-30.md)
 <br>
 [The Seven Domains of Persistence](/surface-167.md)
+<br>
+Boundary → Identity → Mode-Shift → Horizon → Transition → Compression  → Paradox
 #### What Am I Stack
 [Tracking Every Bit Disorder](/surface-19.md)
 <br>
