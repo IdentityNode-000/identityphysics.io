@@ -1,12 +1,8 @@
 # The Seven Domains of Persistence
 The Identity Persistence Framework proposes that identity survives when three conditions remain intact:
-<br>
-•	Constraints survive (Anchor)
-<br>
-•	Change remains explainable (Lineage)
-<br>
-•	Self-correction survives (Compass)
-<br>
+#### •	Constraints survive (Anchor)
+#### •	Change remains explainable (Lineage)
+#### •	Self-correction survives (Compass)
 After applying the framework across different systems, a pattern emerged
 <br>
 Whether examining a person, organization, theory, government, software platform,
