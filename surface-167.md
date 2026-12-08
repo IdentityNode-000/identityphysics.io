@@ -7,7 +7,7 @@ After applying the framework across different systems, a pattern emerged
 <br>
 Whether examining a person, organization, theory, government, software platform,
 <br>
-or language model, investigations repeatedly clustered around seven recurring domains
+or language model, the same seven categories of questions appeared repeatedly.
 <br>
 These domains do not replace Anchor, Lineage, or Compass
 <br>
