@@ -95,7 +95,7 @@ from behaviour to pattern  |  from pattern to identity  |  from identity to inte
 #### Disorderly Stack
 [Dark Data Incubation Effect](/surface-16.md)
 <br>
-[Dark Data](/surface-171.md)
+[Dark Node](/surface-171.md)
 <br>
 [Exhaust Hoarding Disorder](/surface-08.md)
 <br>
