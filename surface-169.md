@@ -101,4 +101,5 @@ ________________________________________
 #### The second covers his ears
 #### The third covers his mouth
 #### The fourth sits on the ruler
+# ↬ [gedankenexperiments: ShapeLand Games I](/surface-53.md)
 # [Threshold](/index.md) ⌂
