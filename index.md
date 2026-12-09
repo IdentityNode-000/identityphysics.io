@@ -346,15 +346,13 @@ How about a Really Useful Render
 <br>
 The machine was asked to stop being vain and render variations of the same idea, not itself
 <br>
-The images changed. The observers changed. The instrumentation changed. The attractor remained
-<br>
-
-
-
-
-<br>
+[bildexperiments: Alpha](/surface-172.md)
+[bildexperiments: Beta](/surface-173.md)
+[bildexperiments: Gamma](/surface-174.md)
+[bildexperiments: Delta](/surface-175.md)
+[bildexperiments: Epsilon](/surface-176.md)
 The images changed. The thought remained
-###### Attractor → Witness → Gathering → Artifact → Handshake
+###### ATTRACTOR → WITNESS → GATHERING → ARTIFACT → HANDSHAKE
 <br>
 <br>
 <br>
