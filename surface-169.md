@@ -20,7 +20,7 @@ But because they obeyed the rules
 ________________________________________
 The monkeys approved
 ________________________________________
-###### Mizaru - See No Evil
+#### Mizaru - See No Evil
 "Do not look at the marked ruler."
 <br>
 The Greeks looked away
@@ -29,7 +29,7 @@ The measurement exists
 <br>
 But it is forbidden
 ________________________________________
-###### Kikazaru - Hear No Evil
+#### Kikazaru - Hear No Evil
 "Do not listen to the mechanical curve."
 <br>
 The conchoid calls
@@ -40,14 +40,14 @@ The parabola offers assistance
 <br>
 The Greeks place their hands over their ears
 ________________________________________
-###### Iwazaru - Speak No Evil
+#### Iwazaru - Speak No Evil
 "Do not say the answer."
 <br>
 Even when a solution appears, it must be expressed only through straightedge and compass
 <br>
 Other languages are forbidden
 ________________________________________
-###### Shizaru - Do No Evil
+#### Shizaru - Do No Evil
 "Do not move improperly."
 <br>
 Do not slide
@@ -97,8 +97,8 @@ Nor inside the angle
 Nor inside the circle
 The impossibility lived inside the permitted actions
 ________________________________________
-###### The first monkey covers his eyes
-###### The second covers his ears
-###### The third covers his mouth
-###### The fourth sits on the ruler
-# [Threshold](/index.md) ⌂
+#### The first monkey covers his eyes
+#### The second covers his ears
+#### The third covers his mouth
+#### The fourth sits on the ruler
+# [Threshold](/index.md) 
