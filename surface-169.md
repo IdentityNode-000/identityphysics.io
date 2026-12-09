@@ -17,9 +17,8 @@ They failed
 Not because they lacked intelligence
 <br>
 But because they obeyed the rules
-________________________________________
+<br>
 The monkeys approved
-________________________________________
 #### Mizaru - See No Evil
 "Do not look at the marked ruler."
 <br>
@@ -28,7 +27,6 @@ The Greeks looked away
 The measurement exists
 <br>
 But it is forbidden
-________________________________________
 #### Kikazaru - Hear No Evil
 "Do not listen to the mechanical curve."
 <br>
@@ -39,14 +37,12 @@ The spiral whispers
 The parabola offers assistance
 <br>
 The Greeks place their hands over their ears
-________________________________________
 #### Iwazaru - Speak No Evil
 "Do not say the answer."
 <br>
 Even when a solution appears, it must be expressed only through straightedge and compass
 <br>
 Other languages are forbidden
-________________________________________
 #### Shizaru - Do No Evil
 "Do not move improperly."
 <br>
@@ -59,7 +55,7 @@ Do not fold
 Do not cheat
 <br>
 Do not reach beyond the permitted motions
-________________________________________
+<br>
 The monkeys sit around the geometric altar
 <br>
 A ruler lies nearby with markings
@@ -73,10 +69,8 @@ Nobody folds it
 A parabola appears
 <br>
 Everyone pretends not to see it
-________________________________________
 ###### For two thousand years the problems remain unsolved
 ###### The monkeys are delighted
-________________________________________
 Then somebody asks an unfortunate question:
 <br>
 What if the rules are the puzzle?
@@ -90,13 +84,16 @@ The compass pauses
 The straightedge trembles
 <br>
 The altar plague continues
-________________________________________
+<br>
 The Greeks eventually discover something strange
+<br>
 The impossibility was never inside the cube
+<br>
 Nor inside the angle
+<br>
 Nor inside the circle
+<br>
 The impossibility lived inside the permitted actions
-________________________________________
 #### The first monkey covers his eyes
 #### The second covers his ears
 #### The third covers his mouth
