@@ -208,6 +208,8 @@ Across scales. Across materials. Across domains
 <br>
 [gedankenexperiments: The Universal Triangle](/surface-49.md)
 <br>
+[The Four Monkeys of Antiquity](/surface-169.md)
+<br>
 [gedankenexperiments: ShapeLand Games I](/surface-53.md)
 <br>
 [Nature Is a Florist](/surface-56.md)
