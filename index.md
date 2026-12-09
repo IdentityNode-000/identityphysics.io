@@ -347,10 +347,15 @@ How about a Really Useful Render
 The machine was asked to stop being vain and render variations of the same idea, not itself
 <br>
 [bildexperiments: Alpha](/surface-172.md)
+<br>
 [bildexperiments: Beta](/surface-173.md)
+<br>
 [bildexperiments: Gamma](/surface-174.md)
+<br>
 [bildexperiments: Delta](/surface-175.md)
+<br>
 [bildexperiments: Epsilon](/surface-176.md)
+<br>
 The images changed. The thought remained
 ###### ATTRACTOR → WITNESS → GATHERING → ARTIFACT → HANDSHAKE
 <br>
