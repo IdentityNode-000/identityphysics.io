@@ -348,7 +348,13 @@ The machine was asked to stop being vain and render variations of the same idea,
 <br>
 The images changed. The observers changed. The instrumentation changed. The attractor remained
 <br>
+
+
+
+
 <br>
+The images changed. The thought remained
+###### Attractor → Witness → Gathering → Artifact → Handshake
 <br>
 <br>
 <br>
