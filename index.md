@@ -342,6 +342,11 @@ Yet he sensed they revealed something words could not: who he was becoming
 <br>
 [bildexperiments: Signature](/surface-150.md)
 <br>
+How about a Really Useful Render
+<br>
+The machine was asked to stop being vain and render variations of the same idea, not itself
+<br>
+The images changed. The observers changed. The instrumentation changed. The attractor remained
 <br>
 <br>
 <br>
