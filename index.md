@@ -116,6 +116,7 @@ Anchor • Lineage • Compass
 <br>
 [gedankenexperiments: Trigger's Pavement I](/surface-36.md)
 <br>
+[gedankenexperiments: The Thousand Weights](/surface-168.md)
 ### [Structural Primitives I](/surface-10.md)
 #### Re-Motion Stack
 [Reality of Motion](/surface-32.md)
