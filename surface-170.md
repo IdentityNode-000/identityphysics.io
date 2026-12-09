@@ -88,10 +88,10 @@ At the end of a long enough chain
 every strawberry becomes a pattern
 <br>
 every pattern becomes a symbol
-
+<br>
 every symbol becomes a shadow
 <br>
 and eventually
 <br>
-## Nothing is real.
+## Nothing is real
 # [Threshold](/index.md) ⌂
