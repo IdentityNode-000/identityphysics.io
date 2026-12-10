@@ -17,7 +17,7 @@
 
 <p>
 <a href="delta.md">
-<img src="DELTA-URL" width="120">
+<img src="https://github.com/user-attachments/assets/872f3ced-60d5-4466-9220-6961cf1547d2" width="120">
 </a>
 
 <a href="epsilon.md">
