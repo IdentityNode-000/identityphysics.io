@@ -21,7 +21,7 @@
 </a>
 
 <a href="epsilon.md">
-<img src="EPSILON-URL" width="120">
+<img src="https://github.com/user-attachments/assets/9b616827-bac9-4529-85a9-3e9e354f01a4" width="120">
 </a>
 
 ...
