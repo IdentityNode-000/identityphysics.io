@@ -2,11 +2,12 @@
 
 <p>
 <a href="alpha.md">
-<img src=src="https://github.com/user-attachments/assets/644fa516-0400-4b4d-bb84-840f8a36241a" width="120">
+<img
+  src=src="https://github.com/user-attachments/assets/644fa516-0400-4b4d-bb84-840f8a36241a" width="120">
 </a>
 
 <a href="beta.md">
-<img src="Story2-URL" width="120">
+<img src="https://github.com/user-attachments/assets/e8d225c7-ca45-4937-9ec6-c7cbf356d8b5" width="120">
 </a>
 
 <a href="gamma.md">
