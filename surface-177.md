@@ -6,7 +6,7 @@
 </a>
 
 <a href="beta.md">
-<img src="BETA-URL" width="120">
+<img src="Story2-URL" width="120">
 </a>
 
 <a href="gamma.md">
