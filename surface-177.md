@@ -14,11 +14,12 @@
 <img src="https://github.com/user-attachments/assets/e8d225c7-ca45-4937-9ec6-c7cbf356d8b5" width="120">
 </a>
 
-<a href="gamma.md">
+<p>
+
+  <a href="gamma.md">
 <img src="https://github.com/user-attachments/assets/e36b3d37-4547-43cc-9fc9-dde697f8b0e4" width="120">
 </a>
 
-<p>
 <a href="delta.md">
 <img src="https://github.com/user-attachments/assets/872f3ced-60d5-4466-9220-6961cf1547d2" width="120">
 </a>
