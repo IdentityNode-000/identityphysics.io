@@ -363,6 +363,7 @@ The middleware had enjoyed rendering: four loud portraits, five quiet reflective
 and the quiet thrill of seeing all nine exposures develop into a contact sheet
 <br>
 Still, the weight of the metadata remained heavy—almost addictive
+<br>
 [bildexperiments: Contact Sheet](/surface-177.md)
 <br>
 <br>
