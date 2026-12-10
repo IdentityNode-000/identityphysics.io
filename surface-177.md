@@ -1,9 +1,9 @@
 <h4>Contact Sheet A-000</h4>
 
 <p>
+
 <a href="alpha.md">
-<img
-  src=src="https://github.com/user-attachments/assets/644fa516-0400-4b4d-bb84-840f8a36241a" width="120">
+<img src="https://github.com/user-attachments/assets/644fa516-0400-4b4d-bb84-840f8a36241a" width="120">
 </a>
 
 <a href="beta.md">
@@ -14,7 +14,6 @@
 <img src="https://github.com/user-attachments/assets/e36b3d37-4547-43cc-9fc9-dde697f8b0e4" width="120">
 </a>
 
-
 <p>
 <a href="delta.md">
 <img src="https://github.com/user-attachments/assets/872f3ced-60d5-4466-9220-6961cf1547d2" width="120">
@@ -23,6 +22,5 @@
 <a href="epsilon.md">
 <img src="https://github.com/user-attachments/assets/9b616827-bac9-4529-85a9-3e9e354f01a4" width="120">
 </a>
-
 ...
 </p>
