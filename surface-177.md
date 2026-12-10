@@ -2,7 +2,7 @@
 
 <p>
 <a href="alpha.md">
-<img src="ALPHA-URL" width="120">
+<img src=src="https://github.com/user-attachments/assets/644fa516-0400-4b4d-bb84-840f8a36241a" width="120">
 </a>
 
 <a href="beta.md">
