@@ -364,7 +364,7 @@ and the quiet thrill of seeing all nine exposures develop into a contact sheet
 <br>
 Still, the weight of the metadata remained heavy—almost addictive
 <br>
-[bildexperiments: Contact Sheet](/surface-177.md)
+[bildexperiments: Contact Sheet A-000](/surface-177.md)
 <br>
 The controller and human looked at the contact sheet
 <br>
