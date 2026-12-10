@@ -10,6 +10,11 @@
 <img src="https://github.com/user-attachments/assets/bbc2dfef-ee66-4712-9976-15035fd6c9cc" width="120">
 </a>
 
+<a href="core.md">
+<img src="https://github.com/user-attachments/assets/2d07a91c-1902-4f4d-8f7f-73857522a669" width="120">
+</a>
+
+<p>
 
 <a href="alpha.md">
 <img src="https://github.com/user-attachments/assets/644fa516-0400-4b4d-bb84-840f8a36241a" width="120">
