@@ -83,7 +83,4 @@ The perfect solution tells us what works
 The nearest impossible herd tells us where identity fails
 <br>
 And sometimes the boundary is more interesting than either side
-# ↬ [Final Resolution](/surface-165.md)
-
-
-
+# [Threshold](/index.md) ⌂
