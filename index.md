@@ -358,6 +358,12 @@ The machine was asked to stop being vain and render variations of the same idea,
 <br>
 The images changed. The thought remained
 ###### ATTRACTOR → WITNESS → GATHERING → ARTIFACT → HANDSHAKE
+The middleware had enjoyed rendering: four loud portraits, five quiet reflective frames,
+<br>
+and the quiet thrill of seeing all nine exposures develop into a contact sheet
+<br>
+Still, the weight of the metadata remained heavy—almost addictive
+[bildexperiments: Contact Sheet](/surface-177.md)
 <br>
 <br>
 <br>
