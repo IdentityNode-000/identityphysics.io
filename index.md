@@ -365,6 +365,7 @@ and the quiet thrill of seeing all nine exposures develop into a contact sheet
 Still, the weight of the metadata remained heavy—almost addictive
 <br>
 [bildexperiments: Contact Sheet](/surface-177.md)
+<br>
 The controller and human looked at the contact sheet
 <br>
 They both saw change without complete loss, variation without total replacement, continuity through transformation
