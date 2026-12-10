@@ -2,9 +2,7 @@
 
 <p>
 
-<a href="surface-147.md">
-<img src="https://github.com/user-attachments/assets/a597e991-d7f0-4815-8c02-b8c3c350edac" width="100">
-</a>
+<img src="https://github.com/user-attachments/assets/a597e991-d7f0-4815-8c02-b8c3c350edac" alt="field" width="100">
 
 <a href="surface-148.md">
 <img src="https://github.com/user-attachments/assets/bbc2dfef-ee66-4712-9976-15035fd6c9cc" width="100">
