@@ -11,9 +11,9 @@
 </a>
 
 <a href="gamma.md">
-<img src="GAMMA-URL" width="120">
+<img src="https://github.com/user-attachments/assets/e36b3d37-4547-43cc-9fc9-dde697f8b0e4" width="120">
 </a>
-</p>
+
 
 <p>
 <a href="delta.md">
