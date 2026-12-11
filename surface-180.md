@@ -69,8 +69,8 @@ ________________________________________
 ###### Witness Transition: Human → Machine-Assisted
 ###### Object: Birch-Swinnerton-Dyer Conjecture
 ###### Status: Unresolved
-###### Invariant: The mathematics remains.
-###### Variable: The witness.
+###### Invariant: The mathematics remains
+###### Variable: The witness
 # ↬ [Maybe-Verse Blues](/surface-84.md)
 # [Threshold](/index.md) ⌂
 
