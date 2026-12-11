@@ -78,7 +78,7 @@ The proof asks what is true,
 Nullas waits behind the theorem,
 <br>
 Just beyond the view
-# ↬ [Maybe-Verse Blues](/surface-84.md)
+# ↬ [The Pattern in the Punch Cards](/surface-180.md)
 # [Threshold](/index.md) ⌂
 
 
