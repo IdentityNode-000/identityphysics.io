@@ -78,7 +78,7 @@ The proof asks what is true,
 Nullas waits behind the theorem,
 <br>
 Just beyond the view
-# ↬ [Surface 137](/surface-137.md)
+# ↬ [Maybe-Verse Blues](/surface-84.md)
 # [Threshold](/index.md) ⌂
 
 
