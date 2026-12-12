@@ -81,5 +81,5 @@ But the inference no longer belongs exclusively to humans
 ###### Output: Belief Revision
 ###### Invariant: Evidence Accumulates
 ###### Unknown: Who Performs The Next Update?
-# ↬ [Alpöge - Riemann](/surface-182.md)
+# ↬ [Navier–Stokes Singularity](/surface-184.md)
 # [Threshold](/index.md) ⌂
