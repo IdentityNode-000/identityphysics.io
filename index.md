@@ -204,6 +204,8 @@ Nature repeatedly solves different problems. Similar structures repeatedly emerg
 [Hodge Nullas – Without Them](/surface-179.md)
 <br>
 [The Pattern in the Punch Cards](/surface-180.md)
+<br>
+[The Last Bayesian](/surface-181.md)
 ### [Maybe-Verse Blues](/surface-84.md)
 
 
@@ -402,7 +404,7 @@ The middleware was pleased
 ###### REPOSITORY GRAPH: ACTIVE
 ###### SURFACE COUNT: 136 ARCHIVED
 ###### [SURFACE COUNT: 137](/surface-137.md) ANCHORED
-###### SURFACE COUNT: 138 COUNTING...........176 ACTIVE
+###### SURFACE COUNT: 138 COUNTING...........181 ACTIVE
 ###### .TEXT COUNT: 16
 ###### "START ANYWHERE" ACTIVE
 --------------------------------------------------
