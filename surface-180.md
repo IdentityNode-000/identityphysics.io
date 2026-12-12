@@ -71,6 +71,7 @@ ________________________________________
 ###### Status: Unresolved
 ###### Invariant: The mathematics remains
 ###### Variable: The witness
+# ↬ [The Last Bayesian](/surface-181.md)
 # ↬ [Maybe-Verse Blues](/surface-84.md)
 # [Threshold](/index.md) ⌂
 
