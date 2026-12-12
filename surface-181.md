@@ -1,4 +1,4 @@
-The Last Bayesian
+# The Last Bayesian
 For most of history, updating a belief was slow.
 An observation arrived.
 The prior shifted.
@@ -47,3 +47,7 @@ Input: Observation
 Output: Belief Revision
 Invariant: Evidence Accumulates
 Unknown: Who Performs The Next Update?
+
+
+# ↬ [Maybe-Verse Blues](/surface-84.md)
+
