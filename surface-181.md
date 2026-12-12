@@ -81,13 +81,5 @@ But the inference no longer belongs exclusively to humans
 ###### Output: Belief Revision
 ###### Invariant: Evidence Accumulates
 ###### Unknown: Who Performs The Next Update?
-# ↬ [Maybe-Verse Blues](/surface-84.md)
+# ↬ [Alpöge - Riemann](/surface-182.md)
 # [Threshold](/index.md) ⌂
-
-
-
-<br>
-
-
-
-
