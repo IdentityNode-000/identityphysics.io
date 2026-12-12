@@ -210,6 +210,8 @@ Nature repeatedly solves different problems. Similar structures repeatedly emerg
 [Navier–Stokes Singularity](/surface-184.md)
 <br>
 [Alpöge - Riemann](/surface-182.md)
+<br>
+[Bhargav Bhatt - Pinches](/surface-185.md)
 ### [Maybe-Verse Blues](/surface-84.md)
 
 
