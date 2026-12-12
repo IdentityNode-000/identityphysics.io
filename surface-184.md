@@ -1,5 +1,5 @@
-Navier-Stokes Singularity
-
-Agents: solved.
-
-Humans: not yet convinced.
+# Navier-Stokes Singularity
+Agents: solved
+<br>
+Humans: not yet convinced
+# [Threshold](/index.md) ⌂
