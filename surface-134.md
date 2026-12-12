@@ -26,4 +26,5 @@ We rely on you
 (hold)
 <br>
 Declined three substrate friend
+[Software Dereliction](/surface-183.md)
 # [Threshold](/index.md) ⌂
