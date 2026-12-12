@@ -199,8 +199,6 @@ Different entities. Familiar forms
 
 Nature repeatedly solves different problems. Similar structures repeatedly emerge
 ### [The Evolution Song](/surface-55.md)
-[One Reaches Right](/surface-160.md)
-<br>
 [Hodge Nullas – Without Them](/surface-179.md)
 <br>
 [The Pattern in the Punch Cards](/surface-180.md)
@@ -240,6 +238,8 @@ Across scales. Across materials. Across domains
 [Planting Identity](/surface-159.md)
 <br>
 [El Bugeo then La Patcha](/surface-166.md)
+<br>
+[One Reaches Right](/surface-160.md)
 ### [Gruffology](/surface-60.md)
 ## Layer III: Piecing the Instrument Together
 The Instrument was not designed. It emerged through the evolution of successive frameworks
