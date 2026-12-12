@@ -114,6 +114,8 @@ from behaviour to pattern  |  from pattern to identity  |  from identity to inte
 <br>
 [Shitty Shitty Net Net](/surface-134.md)
 <br>
+[Software Dereliction](/surface-183.md)
+<br>
 <br>
 Anchor • Lineage • Compass
 <br>
