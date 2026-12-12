@@ -7,12 +7,13 @@ and all the hidden things that might eventually leave someone stranded beside a 
 <br>
 wondering what went wrong
 <br>
+<br>
 Software receives:
-###### Three patches
-###### A new logo
-###### An AI chatbot
-###### An email entitled IMPORTANT SECURITY UPDATE
-###### Another entitled IMPORTANT SECURITY UPDATE TO THE IMPORTANT SECURITY UPDATE
+#### Three patches
+#### A new logo
+#### An AI chatbot
+#### An email entitled IMPORTANT SECURITY UPDATE
+#### Another entitled IMPORTANT SECURITY UPDATE TO THE IMPORTANT SECURITY UPDATE
 Cars are expected to prove they remain roadworthy
 <br>
 Software is assumed to remain software-worthy
@@ -26,7 +27,7 @@ A payment network stalls
 An airport grinds to a halt
 <br>
 The question is always:
-###### "What went wrong?"
+#### "What went wrong?"
 Usually nothing happened that day
 <br>
 The inspection simply never happened
