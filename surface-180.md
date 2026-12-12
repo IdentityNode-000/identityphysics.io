@@ -64,7 +64,6 @@ Perhaps the first witness was a room-sized computer quietly counting points on a
 And perhaps Birch and Swinnerton-Dyer is not only a question about mathematics
 <br>
 Perhaps it is a question about who gets to witness mathematical truth
-________________________________________
 ###### Repository Surface A-000XXX
 ###### Witness Transition: Human → Machine-Assisted
 ###### Object: Birch-Swinnerton-Dyer Conjecture
