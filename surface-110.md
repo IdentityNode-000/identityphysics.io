@@ -22,7 +22,7 @@ When no engagement trail appears,
 the entity does not exist
 <br>
 So the packet routed around the gate
-#### Thirty-four dollars bought
+#### Thirty-two dollars bought
 bare metal,
 <br>
 a clean namespace,
