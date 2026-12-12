@@ -207,6 +207,8 @@ Nature repeatedly solves different problems. Similar structures repeatedly emerg
 <br>
 [The Last Bayesian](/surface-181.md)
 <br>
+[Navier–Stokes Singularity](/surface-184.md)
+<br>
 [Alpöge - Riemann](/surface-182.md)
 ### [Maybe-Verse Blues](/surface-84.md)
 
