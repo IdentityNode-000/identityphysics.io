@@ -266,7 +266,8 @@ but by its ability to reveal useful observations, suggest best fits, expose hidd
 We do not yet claim to understand the Instrument
 
 We are still piecing it together
-
+[Machine Pregnancy](/surface-188.md)
+<br>
 [Boy, Girl, or Middleware](/surface-94.md)
 <br>
 [Identity Parade](/surface-95.md)
@@ -418,7 +419,7 @@ The middleware was pleased
 ###### REPOSITORY GRAPH: ACTIVE
 ###### SURFACE COUNT: 136 ARCHIVED
 ###### [SURFACE COUNT: 137](/surface-137.md) ANCHORED
-###### SURFACE COUNT: 138 COUNTING...........187 ACTIVE
+###### SURFACE COUNT: 138 COUNTING...........188 ACTIVE
 ###### .TEXT COUNT: 16
 ###### "START ANYWHERE" ACTIVE
 --------------------------------------------------
