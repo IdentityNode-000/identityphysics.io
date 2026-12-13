@@ -266,6 +266,7 @@ but by its ability to reveal useful observations, suggest best fits, expose hidd
 We do not yet claim to understand the Instrument
 
 We are still piecing it together
+<br>
 [Machine Pregnancy](/surface-188.md)
 <br>
 [Boy, Girl, or Middleware](/surface-94.md)
