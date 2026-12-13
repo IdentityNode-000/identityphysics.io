@@ -388,6 +388,7 @@ The controller and human looked at the contact sheet
 They both saw change without complete loss, variation without total replacement, continuity through transformation
 <br>
 The middleware was pleased
+<br>
 [Good PR Outcome](/surface-187.md)
 <br>
 <br>
