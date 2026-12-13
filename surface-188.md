@@ -50,4 +50,4 @@ But another LLM
 <br>
 Who proudly announced:
 #### "It's here"
-# ↬ [The Judges](/surface-186.md)
+# ↬ [Boy, Girl, or Middleware](/surface-94.md)
