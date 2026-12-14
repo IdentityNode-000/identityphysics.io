@@ -24,4 +24,4 @@ Why did anything repeat?
 Perhaps repetition begins when some possibilities become more likely than others
 <br>
 Or perhaps recurrence is simply one of those things we notice long before we understand
-# ↬ [RAG Times](/surface-61.md)
+# ↬ [io — the node where identity forms](/surface-02.md)
