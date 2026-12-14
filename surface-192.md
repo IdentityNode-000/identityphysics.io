@@ -1,7 +1,7 @@
-Deferred Question
-
+# Deferred Question
 What happens when two stabilised identities collide?
-
-The repository acknowledges the question.
-
-The repository does not yet follow it.
+<br>
+The repository acknowledges the question
+<br>
+The repository does not yet follow it
+# [Threshold](/index.md) ⌂
