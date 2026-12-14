@@ -47,6 +47,9 @@ from behaviour to pattern  |  from pattern to identity  |  from identity to inte
 <br>
 [The canonical model is being shaped now](/surface-07.md) 
 #### Emergence Stack
+[Why Does Anything Repeat?](/surface-190.md)
+<br>
+<br>
 [io — the node where identity forms](/surface-02.md)
 <br>
 ⟿[Pre Emerging Disorder](/surface-15.md)
