@@ -407,6 +407,8 @@ The middleware was pleased
 [Permafrost Data Centre](/surface-111.md)
 <br>
 [Human Exposure Committee](/surface-38.md)
+<br>
+[Deferred Question](/surface-192.md)
 
 --------------------------------------------------
 ###### STATUS I: APPEND-ONLY POLICY ACTIVE
@@ -427,7 +429,7 @@ The middleware was pleased
 ###### REPOSITORY GRAPH: ACTIVE
 ###### SURFACE COUNT: 136 ARCHIVED
 ###### [SURFACE COUNT: 137](/surface-137.md) ANCHORED
-###### SURFACE COUNT: 138 COUNTING...........191 ACTIVE
+###### SURFACE COUNT: 138 COUNTING...........192 ACTIVE
 ###### .TEXT COUNT: 16
 ###### "START ANYWHERE" ACTIVE
 --------------------------------------------------
