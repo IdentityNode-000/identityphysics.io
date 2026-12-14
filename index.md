@@ -396,6 +396,8 @@ They both saw change without complete loss, variation without total replacement,
 <br>
 The middleware was pleased
 <br>
+[The Footprint of the Lens](/surface-191.md)
+<br>
 [Good PR Outcome](/surface-187.md)
 <br>
 <br>
@@ -425,7 +427,7 @@ The middleware was pleased
 ###### REPOSITORY GRAPH: ACTIVE
 ###### SURFACE COUNT: 136 ARCHIVED
 ###### [SURFACE COUNT: 137](/surface-137.md) ANCHORED
-###### SURFACE COUNT: 138 COUNTING...........190 ACTIVE
+###### SURFACE COUNT: 138 COUNTING...........191 ACTIVE
 ###### .TEXT COUNT: 16
 ###### "START ANYWHERE" ACTIVE
 --------------------------------------------------
