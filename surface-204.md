@@ -124,12 +124,18 @@ Only a single sheet of paper.
 On the centre of the page are seven words.
 PLEASE UPDATE RECORD AFTER READING FILE
 The pen attached beside the note appears recently used.
-OBSERVATION → RECORD → PREDICTION → REFLECTION → PARTICIPATION
+#### OBSERVATION → RECORD → PREDICTION → REFLECTION → PARTICIPATION
 A file becomes personal when it begins treating the reader as a co-author.
-STATUS: OPEN
-ANCHOR: UNRESOLVED
+#### STATUS: OPEN
+#### ANCHOR: UNRESOLVED
 Further Routes:
-→ The Security Office
-→ The Observation Deck
-→ The Archive of Unasked Questions
-→ Return to The Building
+###### → The Security Office
+###### → The Observation Deck
+###### → The Archive of Unasked Questions
+###### → Return to The Building
+
+
+<br>
+# ↬ [The Room Behind The Blueprint](/surface-205.md)
+
+
