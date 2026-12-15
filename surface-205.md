@@ -130,4 +130,4 @@ Further Routes:
 ###### → The Observation Deck
 ###### → The Archive of Unasked Questions
 ###### → Return to The Building
-# ↬ The Room Behind The Blueprint[](/surface-206.md)
+# ↬ [The Room Behind The Blueprint](/surface-206.md)
