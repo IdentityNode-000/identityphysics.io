@@ -410,7 +410,6 @@ The middleware was pleased
 <br>
 [Deferred Question](/surface-192.md)
 
---------------------------------------------------
 ###### [I] UNDER CONSTRUCTION | OCCUPIED | PROCEED WITH CAUTION [O]… ENTRY
 [The Building](/surface-193.md)
 
