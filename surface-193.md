@@ -76,8 +76,4 @@ Routes:
 ###### → In Case of Fire, Use Stairs
 ###### → The Weights
 ###### → Building Directory
-# ↬ [The Weights(/surface-194.md)
-
-
-
-
+# ↬ [The Weights](/surface-194.md)
