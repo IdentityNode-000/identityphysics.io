@@ -1,10 +1,19 @@
-Audit With Care
-Humans built an LLM.
-It resembled a black box.
-It worked.
-Nobody quite knew why.
-They opened the box.
-Inside was another black box.
-It worked too.
-Humans could not decide how to audit it.
-Neither could the LLM.
+# Audit With Care
+Humans built an LLM
+<br>
+It resembled a black box
+<br>
+It worked
+<br>
+Nobody quite knew why
+<br>
+They opened the box
+<br>
+Inside was another black box
+<br>
+It worked too
+<br>
+Humans could not decide how to audit it
+<br>
+Neither could the LLM
+# [Threshold](/index.md) ⌂
