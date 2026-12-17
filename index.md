@@ -95,6 +95,8 @@ from behaviour to pattern  |  from pattern to identity  |  from identity to inte
 [Klassikós Atomism](/surface-101.md)
 <br>
 ←[One Lens Too Many](/surface-63.md)
+<br>
+[The Mouse Ran Up Ye Bot](/surface-207.md)
 ### [Compressed io‑chain invariant](/surface-06.md)
 #### Disorderly Stack
 [Dark Data Incubation Effect](/surface-16.md)
