@@ -16,4 +16,5 @@ It worked too
 Humans could not decide how to audit it
 <br>
 Neither could the LLM
+[Frieda and the Page That Never Appeared](/surface-210.md)
 # [Threshold](/index.md) ⌂
