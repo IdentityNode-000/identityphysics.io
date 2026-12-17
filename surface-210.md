@@ -38,7 +38,9 @@ We named the apparent transition the Planning-to-Production Boundary (PPB)
 <br>
 The repeated interruption was observable. Its underlying cause remained unknown
 #### The Second Observer
-Another AI reviewed the incident, recognised the pattern, praised the explanation and offered to create the very page that had repeatedly failed
+Another AI reviewed the incident, recognised the pattern, praised the explanation
+<br>
+and offered to create the very page that had repeatedly failed
 <br>
 An interesting distinction emerged:
 <br>
@@ -50,7 +52,9 @@ Frieda began as a question about identity surviving transformation
 <br>
 Her unfinished page became a question about whether a task survives the transition from reasoning to execution
 <br>
-The objective persisted through three failed attempts. The artifact never appeared
+The objective persisted through three failed attempts.
+<br>
+The artifact never appeared
 <br>
 Did the task lose its identity, or did the system lose its ability to complete it?
 <br>
