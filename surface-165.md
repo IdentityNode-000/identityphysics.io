@@ -33,4 +33,5 @@ Identity is revealed through verifiable lineage
 Can a traitor be detected before identity itself is verified?
 #### ANSWER
 No. Before a traitor can be identified, the system must first establish a trustworthy method of identifying the participant
+# ↬ [Audit With Care](/surface-208.md)
 # [Threshold](/index.md) ⌂
