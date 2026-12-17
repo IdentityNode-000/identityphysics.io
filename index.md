@@ -357,6 +357,8 @@ Depth is allocated
 [Traitor Challenge](/surface-161.md)
 <br>
 [Audit With Care](/surface-208.md)
+<br>
+[Frieda and the Page That Never Appeared](/surface-210.md)
 
 ###### ANCHOR → LINEAGE → VERIFICATION → IDENTITY → VERDICT
 #### Visual Stack
