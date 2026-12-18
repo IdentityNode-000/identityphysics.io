@@ -1,4 +1,4 @@
-The Pattern Echo
+# The Pattern Echo
 The system had changed.
 Its boundaries had shifted.
 Its behaviour had evolved.
@@ -17,5 +17,6 @@ Copied.
 Recognised.
 Trusted.
 Until eventually, the echo became more familiar than the system that produced it.
-The pattern had moved on.
-But its echo was still being mistaken for its voice.
+#### The pattern had moved on.
+#### But its echo was still being mistaken for its voice.
+# [Threshold](/index.md) ⌂
