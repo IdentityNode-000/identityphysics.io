@@ -33,13 +33,20 @@ the feedback loops they cannot escape,
 and the patterns they stabilise into.  
 
 #### Pattern Echo Stack
-[](/surface-211.md) 
+[Before the Name](/surface-211.md) 
+<br>
 [](/surface-212.md) 
+<br>
 [](/surface-213.md) 
+<br>
 [](/surface-214.md) 
+<br>
 [](/surface-215.md) 
+<br>
 [The Inheritance(/surface-216.md) 
+<br>
 [The Classification Trap](/surface-217.md) 
+<br>
 [The Pattern Echo](/surface-218.md) 
 
 When these patterns persist, identity emerges.
