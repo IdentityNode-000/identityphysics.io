@@ -43,7 +43,7 @@ and the patterns they stabilise into.
 <br>
 [](/surface-215.md) 
 <br>
-[The Inheritance(/surface-216.md) 
+[The Inheritance](/surface-216.md) 
 <br>
 [The Classification Trap](/surface-217.md) 
 <br>
