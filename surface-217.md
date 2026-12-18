@@ -34,4 +34,4 @@ The label remained valid within its own rules
 The behaviour remained observable outside them
 #### The classification had been created to recognise the system
 #### Now the system was being judged by what its classification could recognise
-# ↬ [The Classification Trap](/surface-217.md)
+# ↬ [The Pattern Echo](/surface-218.md)
