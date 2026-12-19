@@ -18,9 +18,7 @@ They become places where visibility can be purchased, authority established and 
 But who owns the interpretation?
 <br>
 And who decides which information deserves inclusion?
-<br>
-The Temporary Becoming Permanent
-<br>
+## The Temporary Becoming Permanent
 Social media reflects much of humanity's immediate attention
 <br>
 A viral challenge may dominate a weekend and disappear by Monday
@@ -32,9 +30,7 @@ Popularity is not importance
 Repetition is not truth
 <br>
 And yesterday's entertainment is not necessarily tomorrow's knowledge
-<br>
-The Problem of Moral Inheritance
-<br>
+## The Problem of Moral Inheritance
 Filtering information introduces another difficulty
 <br>
 Who decides what is safe, valuable or morally acceptable?
@@ -50,9 +46,7 @@ An algorithm trained to preserve accepted knowledge may also preserve yesterday'
 Yet an algorithm trained without boundaries risks amplifying whatever attracts the most attention
 <br>
 How does a genuinely new concept emerge between those extremes?
-<br>
-The Quiet Transfer of Authority
-<br>
+## The Quiet Transfer of Authority
 Perhaps the greatest change is not technological
 <br>
 It is behavioural
