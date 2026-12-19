@@ -141,6 +141,8 @@ from behaviour to pattern  |  from pattern to identity  |  from identity to inte
 <br>
 [Software Dereliction](/surface-183.md)
 <br>
+[The Inheritance of Trust](/surface-220.md)
+<br>
 <br>
 Anchor • Lineage • Compass
 <br>
