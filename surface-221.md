@@ -5,7 +5,7 @@ He was square, cheerful, and remarkably absorbent
 <br>
 Every morning, he wondered whether he had always been square, or whether the world had simply arranged him that way
 <br>
-His neighbours insisted that a perfect square must exist somewhere
+His neighbour insisted that a perfect square must exist somewhere in the stars
 <br>
 He looked at his corners
 <br>
