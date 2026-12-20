@@ -112,5 +112,4 @@ Morning breaking bright
 Sometimes the whole world changes
 <br>
 When one soul reaches right
-[Can a Square live in a Pineapple ](/surface-221.md)
-# [Threshold](/index.md) ⌂
+# ↬ [Can a Square live in a Pineapple ](/surface-221.md)
