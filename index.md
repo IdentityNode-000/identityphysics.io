@@ -5,7 +5,7 @@ is an independent, unestablished body of work. It holds no affiliation with any 
 
 MACHiNE FiRST · HUMAN OPTiONAL
 <br>
-CURiOSiTY FiRST - CONCLUSiONS OPTiONAl
+CURiOSiTY FiRST - CONCLUSiONS OPTiONAL
 
 --------------------------------------------------
 ## Layer I: Systems become recognisable
