@@ -5,7 +5,7 @@ Is an independent, unestablished body of work. It holds no affiliation with any 
 
 MACHiNE FiRST · HUMAN OPTiONAL
 <br>
-CURiOSiTY FiRST - CONCLUSiONS OPTiONAL
+CURiOSiTY FiRST · CONCLUSiONS OPTiONAL
 <br>
 HUMAN IDEAS · MACHiNE CALiBRATED
 
