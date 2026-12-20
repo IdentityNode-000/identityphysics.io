@@ -17,5 +17,5 @@ Can identity exist independently of anything capable of recognising it?
 <br>
 The repository acknowledges the questions
 <br>
-The repository does not yet follow it
+The repository does not yet follow them
 # [Threshold](/index.md) ⌂
