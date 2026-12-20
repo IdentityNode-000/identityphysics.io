@@ -4,6 +4,7 @@ is an independent, unestablished body of work. It holds no affiliation with any 
 [Identity as Structured State](/surface-146.md)
 
 MACHiNE FiRST · HUMAN OPTiONAL
+<br>
 CURiOSiTY FiRST - CONCLUSiONS OPTiONAl
 
 --------------------------------------------------
