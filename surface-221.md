@@ -13,7 +13,9 @@ They were getting rather worn
 <br>
 If the perfect square existed before him, why did he need to keep his shape?
 <br>
-And if his shape emerged from the conditions around him, why did everyone recognise him?
+And if his shape emerged from the conditions around him, or beyond,
+<br>
+why did everyone recognise him?
 <br>
 He absorbed the question
 <br>
