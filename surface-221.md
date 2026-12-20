@@ -1,14 +1,23 @@
-Can a Square live in a Pineapple 
-
-He lived beneath the surface.
-He was square, cheerful, and remarkably absorbent.
-Every morning, he wondered whether he had always been square, or whether the world had simply arranged him that way.
-His neighbours insisted that a perfect square must exist somewhere.
-He looked at his corners.
-They were getting rather worn.
+# Can a Square live in a Pineapple 
+He lived beneath the surface
+<br>
+He was square, cheerful, and remarkably absorbent
+<br>
+Every morning, he wondered whether he had always been square, or whether the world had simply arranged him that way
+<br>
+His neighbours insisted that a perfect square must exist somewhere
+<br>
+He looked at his corners
+<br>
+They were getting rather worn
+<br>
 If the perfect square existed before him, why did he need to keep his shape?
+<br>
 And if his shape emerged from the conditions around him, why did everyone recognise him?
-He absorbed the question.
-Naturally.
-Planton wished he was a square.
-The sponge nodded.
+<br>
+He absorbed the question
+<br>
+Naturally
+#### Planton wished he was a square
+The sponge nodded
+# [Threshold](/index.md) ⌂
