@@ -3,7 +3,8 @@ is an independent, unestablished body of work. It holds no affiliation with any 
 <br>
 [Identity as Structured State](/surface-146.md)
 
-MACHINE FIRST · HUMAN OPTIONAL
+MACHiNE FiRST · HUMAN OPTiONAL
+CURiOSiTY FiRST - CONCLUSiONS OPTiONAl
 
 --------------------------------------------------
 ## Layer I: Systems become recognisable
