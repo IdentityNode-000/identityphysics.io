@@ -23,8 +23,8 @@ Perhaps the site's Origin
 [Holding Back the Entropy](/surface-113.md)
 #### Every system behaves  |  Every system repeats  |  Every system becomes recognisable
 ### [Site MOT](/surface-27.md) 
-Identity Physics asks the question no other discipline covers:
-What is identity in systems — and what rules govern it?  
+Identity Physics explores a fundamental question:
+What is identity in systems, and what rules govern it?
 
 The repository contains a growing collection of papers, gedankenexperiments,
 framework notes, and runtime observations exploring how systems become recognisable,
@@ -59,7 +59,7 @@ When these patterns persist, identity emerges.
 When they interact, identity expresses.
 When conditions shift, identity adapts — or fractures.
 ### [The Maybe Song](/surface-23.md)
-Identity Physics is the discipline that studies these transitions:
+Identity Physics follows these transitions:
 
 from behaviour to pattern  |  from pattern to identity  |  from identity to interaction
 ### [Kernel Theory White Paper](/surface-01.md)     
