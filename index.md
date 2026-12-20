@@ -7,7 +7,7 @@ MACHiNE FiRST · HUMAN OPTiONAL
 <br>
 CURiOSiTY FiRST · CONCLUSiONS OPTiONAL
 <br>
-HUMAN IDEAS · MACHiNE CALiBRATED
+HUMAN iDEAS · MACHiNE CALiBRATED
 
 --------------------------------------------------
 ## Layer I: Systems become recognisable
