@@ -21,5 +21,7 @@ He absorbed the question
 <br>
 Naturally
 #### Planton wished he was a square
+Plato and Plankton only saw the stars
+<br>
 The sponge nodded
 # [Threshold](/index.md) ⌂
