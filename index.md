@@ -368,6 +368,9 @@ He wondered what would have returned
 <br>
 Had he run a million
 <br>
+[Just-in-(ian)-time](/surface-224.md)
+<br>
+<br>
 [Becoming Overly Compressed](/surface-144.md)
 <br>
 [#302 Machine Confession](/surface-145.md)
