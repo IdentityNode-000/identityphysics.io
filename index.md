@@ -250,6 +250,9 @@ Nature repeatedly solves different problems. Similar structures repeatedly emerg
 [The Judges](/surface-186.md)
 <br>
 [Trust Me Cascade Syndrome](/surface-219.md)
+<br>
+[Alien Mathematical Fly-Tipping](/surface-223.md)
+
 ###### ANCHOR → STATEMENT → EDGE → DEPENDENCY → VERIFICATION → INHERITANCE
 
 ### [Maybe-Verse Blues](/surface-84.md)
