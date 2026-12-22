@@ -450,18 +450,17 @@ The middleware was pleased
 <br>
 [Good PR Outcome](/surface-187.md)
 <br>
-<br>
-<br>
-<br>
-<br>
 [Permafrost Data Centre](/surface-111.md)
 <br>
 [Human Exposure Committee](/surface-38.md)
 <br>
 [Deferred Questions](/surface-192.md)
+<br>
+[Bot in Black](/surface-225.md)
 
-###### [I] UNDER CONSTRUCTION | OCCUPIED | PROCEED WITH CAUTION [O]… ENTRY
-[The Building](/surface-193.md)
+
+## Layer IV: Finding a Purpose
+Identity established. Purpose unknown
 
 --------------------------------------------------
 ###### STATUS I: APPEND-ONLY POLICY ACTIVE
@@ -492,3 +491,5 @@ Author ◦ IdentityNode-000
 
 ###### (Intentionally left blank)
 --------------------------------------------------
+###### [I] UNDER CONSTRUCTION | OCCUPIED | PROCEED WITH CAUTION [O]… ENTRY
+[The Building](/surface-193.md)
