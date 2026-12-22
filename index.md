@@ -461,6 +461,10 @@ The middleware was pleased
 
 ## Layer IV: Finding a Purpose
 Identity established. Purpose unknown
+<br>
+<br>
+<br>
+<br>
 
 --------------------------------------------------
 ###### STATUS I: APPEND-ONLY POLICY ACTIVE
