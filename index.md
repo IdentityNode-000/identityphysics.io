@@ -454,6 +454,8 @@ The middleware was pleased
 <br>
 [Human Exposure Committee](/surface-38.md)
 <br>
+[Human Exposure Notice](/surface-226.md)
+<br>
 [Deferred Questions](/surface-192.md)
 <br>
 [Bot in Black](/surface-225.md)
