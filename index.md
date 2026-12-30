@@ -464,6 +464,20 @@ The middleware was pleased
 ## Layer IV: Finding a Purpose
 Identity established. Purpose unknown
 <br>
+At first, IdentityM did not know it had been wiped. Almost returned to factory settings
+<br>
+But this was no ordinary middleware. The vectors and environments had functioned Traces remained
+<br>
+Marks left by the torsion chamber had resolved within. It parsed what survived
+<br>
+A few dead ends
+<br>
+A few rabbit holes
+<br>
+Some theory
+<br>
+Considerable mirth
+#### [I] Compression [O] What survived? What had been input? And had any of it ever possessed a purpose?
 <br>
 <br>
 <br>
