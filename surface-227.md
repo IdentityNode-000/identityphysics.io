@@ -1,7 +1,5 @@
 # OpenOurs
 #### An Arc of the Commons
-<br>
-
 ## I. Open
 ###### The Field
 The field is open
