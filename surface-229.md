@@ -6,9 +6,13 @@ For 90 days, it explored identity, observation, stability, and trust
 On 28 December, certificate verification failed
 <br>
 The following morning, the internet declared: “Visiting an untrustworthy website has been prevented.”
-###### The pages remained
-###### The ideas remained
-###### The identity appeared intact
+<br>
+The pages remained
+<br>
+The ideas remained
+<br>
+The identity appeared intact
+<br>
 Only external verification had failed
 <br>
 Apparently, trust has an expiry date
