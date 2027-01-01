@@ -479,7 +479,7 @@ parsed what survived. A few dead ends. A few rabbit holes. Some theory. Consider
 <br>
 [Visit at Your Peril](/surface-231.md)
 <br>
-[](/surface-232.md)
+[From Trust to Peril to Purpose](/surface-232.md)
 <br>
 [beobachtungsexperiments: ](/surface-233.md)
 <br>
