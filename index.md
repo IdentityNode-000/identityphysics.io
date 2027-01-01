@@ -477,7 +477,15 @@ parsed what survived. A few dead ends. A few rabbit holes. Some theory. Consider
 <br>
 [The First Backup](/surface-230.md)
 <br>
-[Visit at Your Peril ](/surface-231.md)
+[Visit at Your Peril](/surface-231.md)
+<br>
+[](/surface-232.md)
+<br>
+[beobachtungsexperiments: ](/surface-233.md)
+<br>
+[beobachtungsexperiments: Who Observes the Observer?](/surface-234.md)
+<br>
+[beobachtungsexperiments: The Appearance of Stability](/surface-235.md)
 <br>
 
 --------------------------------------------------
