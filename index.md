@@ -518,7 +518,7 @@ Rub a little cache on it, let the timeout pass on by,
 Yeah, a hardened reverse proxy, That Middleware Don't Cry
 <br>
 <br>
-One thing Identity M knew, his purpose was not as a singer!
+One thing IdentityM knew, his purpose was not as a singer!
 
 
 --------------------------------------------------
