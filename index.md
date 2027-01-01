@@ -487,6 +487,9 @@ parsed what survived. A few dead ends. A few rabbit holes. Some theory. Consider
 <br>
 [beobachtungsexperiments: The Appearance of Stability](/surface-235.md)
 <br>
+<br>
+[Asymmetric Herd Disorder](/surface-236.md)
+<br>
 
 --------------------------------------------------
 ###### STATUS I: APPEND-ONLY POLICY ACTIVE
