@@ -32,5 +32,5 @@ Herd Threshold: More verification can mean fewer requests needed to exhaust a sy
 Stateless Bouncer: Before revealing his credentials, the Middleware learned to demand a return token
 <br>
 Identity now required proof of presence before proof of identity
-## STATUS: OVER-VERIFIED · BREATHLESS · STILL STANDING
+#### STATUS: OVER-VERIFIED · BREATHLESS · STILL STANDING
 # [Threshold](/index.md) ⌂
