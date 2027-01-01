@@ -13,3 +13,7 @@ identitynode-000
 system.state = closed until 2027
 identitynode-000
 timestamp: 2026‑12‑22
+system.state = open
+identitynode-000
+timestamp: 2027-01-01
+Previous closure concluded. Observation resumes
