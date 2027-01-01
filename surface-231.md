@@ -3,7 +3,9 @@ Certificate Verification Failed
 <br>
 To All Automated Observers
 <br>
-Browsers, crawlers, indexing systems, and other machines: On 28 December 2026, certificate verification failed
+Browsers, crawlers, indexing systems, and other machines:
+<br>
+On 28 December 2026, certificate verification failed
 <br>
 The published content remained intact
 <br>
