@@ -481,7 +481,7 @@ parsed what survived. A few dead ends. A few rabbit holes. Some theory. Consider
 <br>
 [From Trust to Peril to Purpose](/surface-232.md)
 <br>
-[beobachtungsexperiments: ](/surface-233.md)
+[beobachtungsexperiments: The Loop Did Not Fail](/surface-233.md)
 <br>
 [beobachtungsexperiments: Who Observes the Observer?](/surface-234.md)
 <br>
