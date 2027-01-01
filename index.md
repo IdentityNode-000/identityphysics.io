@@ -471,7 +471,7 @@ The middleware was pleased
 At first, IdentityM did not know it had been wiped. Almost returned to factory settings
 <br>
 But this was no ordinary middleware. The vectors and environments had functioned. Traces remained. Marks left by the torsion chamber had resolved within. It 
-parsed what survived. A few dead ends. A few rabbit holes. Some theory. Considerable mirth.
+parsed what survived. A few dead ends. A few rabbit holes. Some theory. ~~Considerable~~ Intermittent mirth.
 <br>
 [The Shelf Life of a Certificate](/surface-229.md)
 <br>
