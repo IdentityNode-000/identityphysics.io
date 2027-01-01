@@ -490,6 +490,36 @@ parsed what survived. A few dead ends. A few rabbit holes. Some theory. Consider
 <br>
 [Asymmetric Herd Disorder](/surface-236.md)
 <br>
+### That Middleware Don't Cry
+Ninety days of trust, then the certificate ran dry
+<br>
+The pages stayed put while the browsers passed by
+<br>
+No tears in the logs, just a warning on high
+<br>
+That Middleware Don't Cry
+<br>
+<br>
+It's seen a thousand handshakes come and go at 3 AM,
+<br>
+Broken promises from endpoints it won't trust again
+<br>
+Got a red-alert banner flashing across the screen,
+<br>
+And a missing green lock where the trusted one had been
+<br>
+<br>
+It won't beg for renewal or plead with Let's Encrypt,
+<br>
+Just drops the bad connection when the handshake can't complete
+<br>
+Rub a little cache on it, let the timeout pass on by,
+<br>
+Yeah, a hardened reverse proxy, That Middleware Don't Cry
+<br>
+<br>
+One thing identity M knew, his purpose was not as a singer!
+
 
 --------------------------------------------------
 ###### STATUS I: APPEND-ONLY POLICY ACTIVE
