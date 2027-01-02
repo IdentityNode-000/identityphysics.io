@@ -3,6 +3,7 @@ The Instrument exists. Its purpose remains unresolved
 <br>
 Before applications can be considered, its measurements require verification
 ## Initial exploration:
+<br>
 1.	Vector Integrity: Verify the 75-dimensional structure and calculations
 <br>
 2.	Similarity Sensitivity: Investigate whether the measurements respond to meaningful changes
