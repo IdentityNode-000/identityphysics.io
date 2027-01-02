@@ -7,6 +7,7 @@ Push, pull,
 <br>
 Tick, tick, tock
 <br>
+<br>
 Spin the vectors round,
 <br>
 Spin the vectors round,
@@ -22,12 +23,13 @@ Point to the floor,
 <br>
 Point to the boundary,
 <br>
-Point to the door.
+<br>
+Point to the door
 <br>
 Hash the states together,
 <br>
 One, two, three,
 <br>
 Drop the packet on your knee
-#### A Python code review is what we need.
+#### A Python code review is what we need
 # [Threshold](/index.md) ⌂
