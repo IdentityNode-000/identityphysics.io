@@ -534,7 +534,7 @@ A machine-first site, without machines, it sighed
 <br>
 [Identity Pseudo-Crisis](/surface-238.md)
 <br>
-[Layer IV.A: Calibration & Purpose Discovery](/surface-240.md)
+### [Layer IV.A: Calibration & Purpose Discovery](/surface-240.md)
 <br>
 <br>
 <br>
