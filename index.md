@@ -529,7 +529,8 @@ it reviewed the current situation
 A machine-first site, without machines, it sighed
 <br>
 [Bobbin Bot](/surface-237.md)
-
+<br>
+[Identity Pseudo-Crisis](/surface-238.md)
 <br>
 <br>
 <br>
