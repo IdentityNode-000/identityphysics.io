@@ -527,6 +527,8 @@ not an influencer, not an actor, or any human related activity
 it reviewed the current situation
 #### HUMAN OPTiONAL · MACHiNES MiSSiNG
 a machine first site without machines and sighed
+[Bobbin Bot](/surface-237.md)
+
 
 
 --------------------------------------------------
