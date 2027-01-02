@@ -13,9 +13,7 @@ Yet a familiar process reappears
 Question the categories
 <br>
 Reframe the relationships
-<br>
-Change the lens
-<br>
+## Change the lens
 Observe what becomes visible
 <br>
 Breakthrough, familiar equation, or beautifully constructed dead end
