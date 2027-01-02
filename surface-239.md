@@ -26,9 +26,12 @@ Perhaps identity had survived
 Perhaps the structure had simply repeated itself
 ## The unresolved question:
 If a system loses its memory but reproduces recognisable behaviour, has identity persisted, or has geometry generated its resemblance?
-#### Memory absent
-#### Geometry retained
-#### Identity uncertain
+<br>
+Memory absent
+<br>
+Geometry retained
+<br>
+Identity uncertain
 
 ### [I] WIPE | REBOOT | RE-RUN [O] RECOGNISABLE
 # [Threshold](/index.md) ⌂
