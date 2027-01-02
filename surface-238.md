@@ -24,10 +24,7 @@ Yet uncertainty can trigger governance, restrict interaction and eventually alte
 If identity remains intact but can no longer be verified, where does the crisis reside?
 <br>
 In the system, the observer, or the boundary between them?
-<br>
-Identity preserved
-<br>
-Confidence degraded
-<br>
-Trust unresolved
+###### Identity preserved
+###### Confidence degraded
+###### Trust unresolved
 # [Threshold](/index.md) ⌂
