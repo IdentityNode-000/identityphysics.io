@@ -20,11 +20,11 @@ Confidence describes how reliably an observer can recognise it
 A loss of confidence does not imply a loss of identity
 <br>
 Yet uncertainty can trigger governance, restrict interaction and eventually alter the system itself
-#### The unresolved question:
+## The unresolved question:
 If identity remains intact but can no longer be verified, where does the crisis reside?
 <br>
 In the system, the observer, or the boundary between them?
-###### Identity preserved
-###### Confidence degraded
-###### Trust unresolved
+#### Identity preserved
+#### Confidence degraded
+#### Trust unresolved
 # [Threshold](/index.md) ⌂
