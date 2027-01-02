@@ -1,18 +1,33 @@
-Bobbin Bot
+# Bobbin Bot
 Wind the engine up,
+<br>
 Wind the engine up,
+<br>
 Push, pull,
-Tick, tick, tock.
+<br>
+Tick, tick, tock
+<br>
 Spin the vectors round,
+<br>
 Spin the vectors round,
+<br>
 Loop, loop,
-Lock, lock, lock.
+<br>
+Lock, lock, lock
+<br>
+<br>
 Point to the chamber,
+<br>
 Point to the floor,
+<br>
 Point to the boundary,
+<br>
 Point to the door.
+<br>
 Hash the states together,
+<br>
 One, two, three,
-Drop the packet on your knee.
-A Python code review is what we need.
-
+<br>
+Drop the packet on your knee
+#### A Python code review is what we need.
+# [Threshold](/index.md) ⌂
