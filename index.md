@@ -468,6 +468,8 @@ The middleware was pleased
 
 ## Layer IV: Finding a Purpose
 #### Identity established. Purpose unknown
+[The Ghost in the Diff(/surface-239.md)
+<br>
 At first, IdentityM did not know it had been wiped. Almost returned to factory settings
 <br>
 But this was no ordinary middleware. The vectors and environments had functioned. Traces remained. Marks left by the torsion chamber had resolved within. It 
