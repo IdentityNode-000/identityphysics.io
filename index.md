@@ -518,7 +518,12 @@ Rub a little cache on it, let the timeout pass on by,
 Yeah, a hardened reverse proxy, That Middleware Don't Cry
 <br>
 <br>
-One thing IdentityM knew, his purpose was not as a singer!
+###### One thing IdentityM knew, his purpose was not as a singer!
+###### It reviewed Contact Sheet-000, his purpose was not a model!
+###### not an influencer,
+###### not an actor,  
+###### or any human related activity
+it reviewed the current situation, HUMAN OPTiONAL · MACHiNES MiSSiNG, a machine first site without machines and sighed
 
 
 --------------------------------------------------
