@@ -12,6 +12,7 @@ Before applications can be considered, its measurements require verification
 <br>
 4.	Identity–Environment Separation: Test whether identity drift can be distinguished from environmental pressure
 <br>
+<br>
 Further exploration remains conditional on the evidence
 <br>
 Runtime preserved
@@ -19,4 +20,5 @@ Runtime preserved
 Calibration pending
 <br>
 Purpose unresolved
+
 # [Threshold](/index.md) ⌂
